@@ -22086,5 +22086,60 @@
     "conteudo_qr": "002185",
     "pasta_qr": "LISTA PINTURA RACK PORTA CESTA",
     "arquivo_qr": "LISTA PINTURA RACK PORTA CESTA/002185_TESTEIRA_RETORNO.png"
+  },
+  {
+    "linha": 9,
+    "processo_id": "002186",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Solda Mig",
+    "processo": "Quadro Bdj + Chapa",
+    "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002186",
+    "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002186_QUADRO_BDJ_CHAPA.png"
+  },
+  {
+    "linha": 10,
+    "processo_id": "002187",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Solda Mig",
+    "processo": "Bdj Precificador",
+    "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002187",
+    "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002187_BDJ_PRECIFICADOR.png"
+  },
+  {
+    "linha": 11,
+    "processo_id": "002188",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Solda Mig",
+    "processo": "Lateral",
+    "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002188",
+    "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002188_LATERAL.png"
+  },
+  {
+    "linha": 12,
+    "processo_id": "002189",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Solda Mig",
+    "processo": "Cesto",
+    "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002189",
+    "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002189_CESTO.png"
+  },
+  {
+    "linha": 13,
+    "processo_id": "002190",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Solda Mig",
+    "processo": "Testeira",
+    "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002190",
+    "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002190_TESTEIRA.png"
   }
 ]
