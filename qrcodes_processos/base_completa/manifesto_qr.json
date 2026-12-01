@@ -22114,14 +22114,14 @@
     "processo_id": "002188",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
-    "processo": "Lateral",
+    "processo": "Lateral Esquerda",
     "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
     "conteudo_qr": "002188",
     "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
-    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002188_LATERAL.png"
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002188_LATERAL_ESQUERDA.png"
   },
   {
-    "linha": 12,
+    "linha": 13,
     "processo_id": "002189",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22132,7 +22132,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002189_CESTO.png"
   },
   {
-    "linha": 13,
+    "linha": 14,
     "processo_id": "002190",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22163,5 +22163,16 @@
     "conteudo_qr": "002192",
     "pasta_qr": "LISTA PINTURA RACK CROSS",
     "arquivo_qr": "LISTA PINTURA RACK CROSS/002192_CORPO.png"
+  },
+  {
+    "linha": 12,
+    "processo_id": "002193",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Solda Mig",
+    "processo": "Lateral Direita",
+    "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002193",
+    "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002193_LATERAL_DIREITA.png"
   }
 ]
