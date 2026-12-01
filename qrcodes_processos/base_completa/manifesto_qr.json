@@ -22141,5 +22141,27 @@
     "conteudo_qr": "002190",
     "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002190_TESTEIRA.png"
+  },
+  {
+    "linha": 2,
+    "processo_id": "002191",
+    "acabado": "RACK CROSS",
+    "ferramental": "Envio à Pintura",
+    "processo": "Corpo",
+    "planilha": "LISTA PINTURA RACK CROSS.xlsx",
+    "conteudo_qr": "002191",
+    "pasta_qr": "LISTA PINTURA RACK CROSS",
+    "arquivo_qr": "LISTA PINTURA RACK CROSS/002191_CORPO.png"
+  },
+  {
+    "linha": 3,
+    "processo_id": "002192",
+    "acabado": "RACK CROSS",
+    "ferramental": "Retorno da Pintura",
+    "processo": "Corpo",
+    "planilha": "LISTA PINTURA RACK CROSS.xlsx",
+    "conteudo_qr": "002192",
+    "pasta_qr": "LISTA PINTURA RACK CROSS",
+    "arquivo_qr": "LISTA PINTURA RACK CROSS/002192_CORPO.png"
   }
 ]
