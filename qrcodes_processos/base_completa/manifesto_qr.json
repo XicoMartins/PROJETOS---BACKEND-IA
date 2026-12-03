@@ -22092,25 +22092,25 @@
     "processo_id": "002186",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
-    "processo": "Quadro Bdj + Chapa",
+    "processo": "Quadro Bdj Menor + Chapa",
     "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
     "conteudo_qr": "002186",
     "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
-    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002186_QUADRO_BDJ_CHAPA.png"
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002186_QUADRO_BDJ_MENOR_CHAPA.png"
   },
   {
     "linha": 12,
     "processo_id": "002187",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
-    "processo": "Bdj Precificador",
+    "processo": "Quadro Bdj Média + Chapa",
     "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
     "conteudo_qr": "002187",
     "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
-    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002187_BDJ_PRECIFICADOR.png"
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002187_QUADRO_BDJ_MEDIA_CHAPA.png"
   },
   {
-    "linha": 13,
+    "linha": 14,
     "processo_id": "002188",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22121,7 +22121,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002188_LATERAL_ESQUERDA.png"
   },
   {
-    "linha": 15,
+    "linha": 16,
     "processo_id": "002189",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22132,7 +22132,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002189_CESTO.png"
   },
   {
-    "linha": 16,
+    "linha": 17,
     "processo_id": "002190",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22165,7 +22165,7 @@
     "arquivo_qr": "LISTA PINTURA RACK CROSS/002192_CORPO.png"
   },
   {
-    "linha": 14,
+    "linha": 15,
     "processo_id": "002193",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22196,5 +22196,16 @@
     "conteudo_qr": "002195",
     "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002195_J_428_TESTEIRA.png"
+  },
+  {
+    "linha": 13,
+    "processo_id": "002196",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Solda Mig",
+    "processo": "Quadro Bdj Maior + Chapa",
+    "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002196",
+    "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002196_QUADRO_BDJ_MAIOR_CHAPA.png"
   }
 ]
