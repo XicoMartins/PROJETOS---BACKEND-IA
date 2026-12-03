@@ -22207,5 +22207,159 @@
     "conteudo_qr": "002196",
     "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002196_QUADRO_BDJ_MAIOR_CHAPA.png"
+  },
+  {
+    "linha": 2,
+    "processo_id": "002197",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Envio à Pintura",
+    "processo": "Lateral Direita",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002197",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002197_LATERAL_DIREITA.png"
+  },
+  {
+    "linha": 3,
+    "processo_id": "002198",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Envio à Pintura",
+    "processo": "Lateral Esquerda",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002198",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002198_LATERAL_ESQUERDA.png"
+  },
+  {
+    "linha": 4,
+    "processo_id": "002199",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Envio à Pintura",
+    "processo": "Testeira",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002199",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002199_TESTEIRA.png"
+  },
+  {
+    "linha": 5,
+    "processo_id": "002200",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Envio à Pintura",
+    "processo": "Cesto",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002200",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002200_CESTO.png"
+  },
+  {
+    "linha": 6,
+    "processo_id": "002201",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Envio à Pintura",
+    "processo": "Bandeja Pequena",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002201",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002201_BANDEJA_PEQUENA.png"
+  },
+  {
+    "linha": 7,
+    "processo_id": "002202",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Envio à Pintura",
+    "processo": "Bandeja Média",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002202",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002202_BANDEJA_MEDIA.png"
+  },
+  {
+    "linha": 8,
+    "processo_id": "002203",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Envio à Pintura",
+    "processo": "Bandeja Grande",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002203",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002203_BANDEJA_GRANDE.png"
+  },
+  {
+    "linha": 9,
+    "processo_id": "002204",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Retorno da Pintura",
+    "processo": "Lateral Direita",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002204",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002204_LATERAL_DIREITA.png"
+  },
+  {
+    "linha": 10,
+    "processo_id": "002205",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Retorno da Pintura",
+    "processo": "Lateral Esquerda",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002205",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002205_LATERAL_ESQUERDA.png"
+  },
+  {
+    "linha": 11,
+    "processo_id": "002206",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Retorno da Pintura",
+    "processo": "Testeira",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002206",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002206_TESTEIRA.png"
+  },
+  {
+    "linha": 12,
+    "processo_id": "002207",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Retorno da Pintura",
+    "processo": "Cesto",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002207",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002207_CESTO.png"
+  },
+  {
+    "linha": 13,
+    "processo_id": "002208",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Retorno da Pintura",
+    "processo": "Bandeja Pequena",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002208",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002208_BANDEJA_PEQUENA.png"
+  },
+  {
+    "linha": 14,
+    "processo_id": "002209",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Retorno da Pintura",
+    "processo": "Bandeja Média",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002209",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002209_BANDEJA_MEDIA.png"
+  },
+  {
+    "linha": 15,
+    "processo_id": "002210",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Retorno da Pintura",
+    "processo": "Bandeja Grande",
+    "planilha": "LISTA PINTURA RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002210",
+    "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002210_BANDEJA_GRANDE.png"
   }
 ]
