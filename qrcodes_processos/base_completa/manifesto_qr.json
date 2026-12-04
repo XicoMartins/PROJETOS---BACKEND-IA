@@ -21857,7 +21857,7 @@
     "arquivo_qr": "LISTA PINTURA RACK GONDOLA/002164_CHAPA_FUNDO_RETORNO.png"
   },
   {
-    "linha": 2,
+    "linha": 4,
     "processo_id": "002165",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Dobradeira de Chapas",
@@ -21868,7 +21868,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002165_BDJ_SUPERIOR_AMASSAMENTO.png"
   },
   {
-    "linha": 3,
+    "linha": 5,
     "processo_id": "002166",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Dobradeira de Chapas",
@@ -21879,7 +21879,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002166_BDJ_SUPERIOR_DOBRA.png"
   },
   {
-    "linha": 4,
+    "linha": 6,
     "processo_id": "002167",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Dobradeira de Chapas",
@@ -21890,7 +21890,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002167_BDJ_MEIO_AMASSAMENTO.png"
   },
   {
-    "linha": 5,
+    "linha": 7,
     "processo_id": "002168",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Dobradeira de Chapas",
@@ -21901,7 +21901,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002168_BDJ_MEIO_DOBRA.png"
   },
   {
-    "linha": 6,
+    "linha": 8,
     "processo_id": "002169",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Dobradeira de Chapas",
@@ -21912,7 +21912,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002169_BDJ_INFERIOR_AMASSAMENTO.png"
   },
   {
-    "linha": 7,
+    "linha": 9,
     "processo_id": "002170",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Dobradeira de Chapas",
@@ -21923,7 +21923,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002170_BDJ_INFERIOR_DOBRA.png"
   },
   {
-    "linha": 8,
+    "linha": 10,
     "processo_id": "002171",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Dobradeira de Chapas",
@@ -22088,7 +22088,7 @@
     "arquivo_qr": "LISTA PINTURA RACK PORTA CESTA/002185_TESTEIRA_RETORNO.png"
   },
   {
-    "linha": 11,
+    "linha": 13,
     "processo_id": "002186",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22099,7 +22099,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002186_QUADRO_BDJ_MENOR_CHAPA.png"
   },
   {
-    "linha": 12,
+    "linha": 14,
     "processo_id": "002187",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22110,7 +22110,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002187_QUADRO_BDJ_MEDIA_CHAPA.png"
   },
   {
-    "linha": 14,
+    "linha": 16,
     "processo_id": "002188",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22121,7 +22121,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002188_LATERAL_ESQUERDA.png"
   },
   {
-    "linha": 16,
+    "linha": 18,
     "processo_id": "002189",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22132,7 +22132,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002189_CESTO.png"
   },
   {
-    "linha": 17,
+    "linha": 19,
     "processo_id": "002190",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22165,7 +22165,7 @@
     "arquivo_qr": "LISTA PINTURA RACK CROSS/002192_CORPO.png"
   },
   {
-    "linha": 15,
+    "linha": 17,
     "processo_id": "002193",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22176,7 +22176,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002193_LATERAL_DIREITA.png"
   },
   {
-    "linha": 9,
+    "linha": 11,
     "processo_id": "002194",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Dobradeira de Chapas",
@@ -22187,7 +22187,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002194_U_671_TESTEIRA.png"
   },
   {
-    "linha": 10,
+    "linha": 12,
     "processo_id": "002195",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Dobradeira de Chapas",
@@ -22198,7 +22198,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002195_J_428_TESTEIRA.png"
   },
   {
-    "linha": 13,
+    "linha": 15,
     "processo_id": "002196",
     "acabado": "RACK ARAMADO MISTO",
     "ferramental": "Solda Mig",
@@ -22361,5 +22361,27 @@
     "conteudo_qr": "002210",
     "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
     "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002210_BANDEJA_GRANDE.png"
+  },
+  {
+    "linha": 2,
+    "processo_id": "002211",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Dobradeira de Tubos",
+    "processo": "Tubo Curvo Base",
+    "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002211",
+    "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002211_TUBO_CURVO_BASE.png"
+  },
+  {
+    "linha": 3,
+    "processo_id": "002212",
+    "acabado": "RACK ARAMADO MISTO",
+    "ferramental": "Dobradeira de Tubos",
+    "processo": "Tubo Curvo Lateral",
+    "planilha": "LISTA DE PROCESSO RACK ARAMADO MISTO.xlsx",
+    "conteudo_qr": "002212",
+    "pasta_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO",
+    "arquivo_qr": "LISTA DE PROCESSO RACK ARAMADO MISTO/002212_TUBO_CURVO_LATERAL.png"
   }
 ]
