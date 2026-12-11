@@ -22405,5 +22405,137 @@
     "conteudo_qr": "002214",
     "pasta_qr": "LISTA PINTURA RACK ARAMADO MISTO",
     "arquivo_qr": "LISTA PINTURA RACK ARAMADO MISTO/002214_ARAME_X.png"
+  },
+  {
+    "linha": 10,
+    "processo_id": "002215",
+    "acabado": "RACK CROSS",
+    "ferramental": "Dobra a Quente",
+    "processo": "Precificador Dobra a Quente",
+    "planilha": "LISTA DE PROCESSO RACK CROSS.xlsx",
+    "conteudo_qr": "002215",
+    "pasta_qr": "LISTA DE PROCESSO RACK CROSS",
+    "arquivo_qr": "LISTA DE PROCESSO RACK CROSS/002215_PRECIFICADOR_DOBRA_A_QUENTE.png"
+  },
+  {
+    "linha": 11,
+    "processo_id": "002216",
+    "acabado": "RACK CROSS",
+    "ferramental": "Montagem",
+    "processo": "Arte Lateral",
+    "planilha": "LISTA DE PROCESSO RACK CROSS.xlsx",
+    "conteudo_qr": "002216",
+    "pasta_qr": "LISTA DE PROCESSO RACK CROSS",
+    "arquivo_qr": "LISTA DE PROCESSO RACK CROSS/002216_ARTE_LATERAL.png"
+  },
+  {
+    "linha": 12,
+    "processo_id": "002217",
+    "acabado": "RACK CROSS",
+    "ferramental": "Montagem",
+    "processo": "Arte nos Precificadores",
+    "planilha": "LISTA DE PROCESSO RACK CROSS.xlsx",
+    "conteudo_qr": "002217",
+    "pasta_qr": "LISTA DE PROCESSO RACK CROSS",
+    "arquivo_qr": "LISTA DE PROCESSO RACK CROSS/002217_ARTE_NOS_PRECIFICADORES.png"
+  },
+  {
+    "linha": 13,
+    "processo_id": "002218",
+    "acabado": "RACK CROSS",
+    "ferramental": "Embalamento",
+    "processo": "Plástico-Bolha no Rack",
+    "planilha": "LISTA DE PROCESSO RACK CROSS.xlsx",
+    "conteudo_qr": "002218",
+    "pasta_qr": "LISTA DE PROCESSO RACK CROSS",
+    "arquivo_qr": "LISTA DE PROCESSO RACK CROSS/002218_PLASTICO_BOLHA_NO_RACK.png"
+  },
+  {
+    "linha": 14,
+    "processo_id": "002219",
+    "acabado": "RACK CROSS",
+    "ferramental": "Embalamento",
+    "processo": "Rack Completo Embalado",
+    "planilha": "LISTA DE PROCESSO RACK CROSS.xlsx",
+    "conteudo_qr": "002219",
+    "pasta_qr": "LISTA DE PROCESSO RACK CROSS",
+    "arquivo_qr": "LISTA DE PROCESSO RACK CROSS/002219_RACK_COMPLETO_EMBALADO.png"
+  },
+  {
+    "linha": 32,
+    "processo_id": "002220",
+    "acabado": "RACK PORTA CESTA",
+    "ferramental": "Montagem",
+    "processo": "Pé Nivelador no Rack",
+    "planilha": "LISTA DE PROCESSO RACK PORTA CESTA.xlsx",
+    "conteudo_qr": "002220",
+    "pasta_qr": "LISTA DE PROCESSO RACK PORTA CESTA",
+    "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002220_PE_NIVELADOR_NO_RACK.png"
+  },
+  {
+    "linha": 33,
+    "processo_id": "002221",
+    "acabado": "RACK PORTA CESTA",
+    "ferramental": "Montagem",
+    "processo": "Arte na Base",
+    "planilha": "LISTA DE PROCESSO RACK PORTA CESTA.xlsx",
+    "conteudo_qr": "002221",
+    "pasta_qr": "LISTA DE PROCESSO RACK PORTA CESTA",
+    "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002221_ARTE_NA_BASE.png"
+  },
+  {
+    "linha": 34,
+    "processo_id": "002222",
+    "acabado": "RACK PORTA CESTA",
+    "ferramental": "Montagem",
+    "processo": "Arte na Testeira",
+    "planilha": "LISTA DE PROCESSO RACK PORTA CESTA.xlsx",
+    "conteudo_qr": "002222",
+    "pasta_qr": "LISTA DE PROCESSO RACK PORTA CESTA",
+    "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002222_ARTE_NA_TESTEIRA.png"
+  },
+  {
+    "linha": 35,
+    "processo_id": "002223",
+    "acabado": "RACK PORTA CESTA",
+    "ferramental": "Embalamento",
+    "processo": "Plástico-Bolha na Base",
+    "planilha": "LISTA DE PROCESSO RACK PORTA CESTA.xlsx",
+    "conteudo_qr": "002223",
+    "pasta_qr": "LISTA DE PROCESSO RACK PORTA CESTA",
+    "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002223_PLASTICO_BOLHA_NA_BASE.png"
+  },
+  {
+    "linha": 36,
+    "processo_id": "002224",
+    "acabado": "RACK PORTA CESTA",
+    "ferramental": "Embalamento",
+    "processo": "Plástico-Bolha no Quadro",
+    "planilha": "LISTA DE PROCESSO RACK PORTA CESTA.xlsx",
+    "conteudo_qr": "002224",
+    "pasta_qr": "LISTA DE PROCESSO RACK PORTA CESTA",
+    "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002224_PLASTICO_BOLHA_NO_QUADRO.png"
+  },
+  {
+    "linha": 37,
+    "processo_id": "002225",
+    "acabado": "RACK PORTA CESTA",
+    "ferramental": "Embalamento",
+    "processo": "Plástico-Bolha na Testeira",
+    "planilha": "LISTA DE PROCESSO RACK PORTA CESTA.xlsx",
+    "conteudo_qr": "002225",
+    "pasta_qr": "LISTA DE PROCESSO RACK PORTA CESTA",
+    "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002225_PLASTICO_BOLHA_NA_TESTEIRA.png"
+  },
+  {
+    "linha": 38,
+    "processo_id": "002226",
+    "acabado": "RACK PORTA CESTA",
+    "ferramental": "Embalamento",
+    "processo": "Rack Desmontado Embalado",
+    "planilha": "LISTA DE PROCESSO RACK PORTA CESTA.xlsx",
+    "conteudo_qr": "002226",
+    "pasta_qr": "LISTA DE PROCESSO RACK PORTA CESTA",
+    "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002226_RACK_DESMONTADO_EMBALADO.png"
   }
 ]
