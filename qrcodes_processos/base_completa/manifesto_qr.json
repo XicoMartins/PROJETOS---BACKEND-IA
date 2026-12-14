@@ -22495,7 +22495,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002222_ARTE_NA_TESTEIRA.png"
   },
   {
-    "linha": 35,
+    "linha": 36,
     "processo_id": "002223",
     "acabado": "RACK PORTA CESTA",
     "ferramental": "Embalamento",
@@ -22506,7 +22506,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002223_PLASTICO_BOLHA_NA_BASE.png"
   },
   {
-    "linha": 36,
+    "linha": 37,
     "processo_id": "002224",
     "acabado": "RACK PORTA CESTA",
     "ferramental": "Embalamento",
@@ -22517,7 +22517,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002224_PLASTICO_BOLHA_NO_QUADRO.png"
   },
   {
-    "linha": 37,
+    "linha": 38,
     "processo_id": "002225",
     "acabado": "RACK PORTA CESTA",
     "ferramental": "Embalamento",
@@ -22528,7 +22528,7 @@
     "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002225_PLASTICO_BOLHA_NA_TESTEIRA.png"
   },
   {
-    "linha": 38,
+    "linha": 39,
     "processo_id": "002226",
     "acabado": "RACK PORTA CESTA",
     "ferramental": "Embalamento",
@@ -22537,5 +22537,16 @@
     "conteudo_qr": "002226",
     "pasta_qr": "LISTA DE PROCESSO RACK PORTA CESTA",
     "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002226_RACK_DESMONTADO_EMBALADO.png"
+  },
+  {
+    "linha": 35,
+    "processo_id": "002227",
+    "acabado": "RACK PORTA CESTA",
+    "ferramental": "Montagem",
+    "processo": "Ponteira Preta na Testeira",
+    "planilha": "LISTA DE PROCESSO RACK PORTA CESTA.xlsx",
+    "conteudo_qr": "002227",
+    "pasta_qr": "LISTA DE PROCESSO RACK PORTA CESTA",
+    "arquivo_qr": "LISTA DE PROCESSO RACK PORTA CESTA/002227_PONTEIRA_PRETA_NA_TESTEIRA.png"
   }
 ]
